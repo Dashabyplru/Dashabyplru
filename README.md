@@ -1,6 +1,6 @@
 <!-- МИЛЫЙ ВЕРХНИЙ БАННЕР -->
 <div align="center">
-  <img src="[https://vercel.app](https://github.com/user-attachments/assets/b78bd63f-97a6-4336-a3c9-b30b7adf206f)" width="50%" />
+  <img src="https://i.pinimg.com/736x/57/d2/6c/57d26c9a4e84faa3a0ae01c2a9e5648b.jpg" width="100%" />
 </div>
 
 ### 🌸 Хто я и зачем я здесь

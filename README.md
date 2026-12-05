@@ -1,6 +1,6 @@
 <!-- МИЛЫЙ ВЕРХНИЙ БАННЕР -->
 <div align="center">
-  <img src="https://i.pinimg.com/736x/57/d2/6c/57d26c9a4e84faa3a0ae01c2a9e5648b.jpg" width="100%" />
+  <img src="https://i.pinimg.com/736x/03/e8/19/03e819198d8b2d2324b0a74a5e81d539.jpg" width="100%" />
 </div>
 
 ### 🌸 Хто я и зачем я здесь

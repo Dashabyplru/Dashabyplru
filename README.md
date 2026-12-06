@@ -1,8 +1,6 @@
 
 <!-- 💜 HEADER -->
 <div align="center">
-
-  <h1>💜 HELLO WORLD!</h1>
   <h2>Hi, I'm Bibbliq! ✨</h2>
   <p>Software Engineering Student | Aspiring JavaScript Developer</p>
 

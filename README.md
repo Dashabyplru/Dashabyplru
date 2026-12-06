@@ -1,109 +1,140 @@
-\<!-- 💜 PROFILE HEADER -->
 
-\<div align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:4B006E,50:8A00A8,100:30004D&height=190&section=header&text=HELLO%20WORLD&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=WELCOME%20TO%20MY%20PROFILE&descSize=14&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:4B006E,50:8A00A8,100:30004D\&height=190\&section=header\&text=HELLO%20WORLD\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=WELCOME%20TO%20MY%20PROFILE\&descSize=14\&descAlignY=60\&animation=fadeIn)" width="100%" />
+<!-- 💜 HEADER -->
+<div align="center">
 
-&#x20; \<h2>😇 Hi! I'm Bibbliq\</h2>
-&#x20; \<p>\<b>Student · Beginner Developer · Technology Enthusiast\</b>\</p>
+  <h1>💜 HELLO WORLD!</h1>
+  <h2>Hi, I'm Bibbliq! ✨</h2>
+  <p>Software Engineering Student | Aspiring JavaScript Developer</p>
 
-&#x20; \<a href="[https://github.com/Dashabyplru](https://github.com/Dashabyplru)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Dashabyplru-9B59B6?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Dashabyplru-9B59B6?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Status-Learning-8E44AD?style=for-the-badge](https://img.shields.io/badge/Status-Learning-8E44AD?style=for-the-badge)" />
-\</div>
+  <a href="https://github.com/Dashabyplru">
+    <img src="https://img.shields.io/badge/GitHub-Dashabyplru-9B59B6?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 
-\<br/>
+</div>
 
-\<!-- 🐒 MY MASCOT -->
+<br>
 
-\<div align="center">
-&#x20; \<img src="[https://i.pinimg.com/736x/03/e8/19/03e819198d8b2d2324b0a74a5e81d539.jpg](https://i.pinimg.com/736x/03/e8/19/03e819198d8b2d2324b0a74a5e81d539.jpg)" width="75%" />
-\</div>
+<!-- 🐒 MY MONKEY -->
+<div align="center">
+  <img
+    src="https://i.pinimg.com/736x/03/e8/19/03e819198d8b2d2324b0a74a5e81d539.jpg"
+    width="100%"
+    alt="Monkey"
+  />
+</div>
 
-\<br/>
+<br>
 
-## 💜 ABOUT ME
+<!-- ABOUT ME -->
+<h2 align="center">♡ ABOUT ME ♡</h2>
 
-Hey! I'm **Bibbliq** (Dashabyplru).
-
-I'm a student at BSTU interested in programming, web development and software engineering.
-
-I enjoy learning new technologies, creating projects and improving my coding skills.
-
-- 🎓 Studying at BSTU
-- 💻 Interested in Web Development and Software Development
-- 🌱 Currently exploring different programming languages
-- 🚀 Working on educational and personal projects
-- ✨ Always learning something new
-
----
-
-## 🛠️ TECHNOLOGIES & TOOLS
-
-\<div align="center">
-
-**Languages**
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,cpp,java,python,bash](https://skillicons.dev/icons?i=html,css,js,cpp,java,python,bash)" />
-
-\<br/>\<br/>
-
-**Tools**
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea](https://skillicons.dev/icons?i=git,github,vscode,idea)" />
-
-\</div>
+<p align="center">
+  Hi! I'm Darya, also known as Bibbliq!
+  <br><br>
+  🎓 I'm studying Software Engineering at BSTU.
+  <br>
+  💻 I'm interested in programming, web development and creating software.
+  <br>
+  💛 My main direction is JavaScript development.
+  <br>
+  ⚛️ I want to learn React.js and Node.js and become a Full-Stack Developer.
+  <br>
+  🌱 Always learning, experimenting and improving my skills.
+  <br>
+  🎮 I love playing video games.
+  <br>
+  🎧 Music lover — especially Yandex Music.
+</p>
 
 ---
 
-## 🚀 FEATURED PROJECTS
+<!-- LANGUAGES -->
+<h2 align="center">⌗ LANGUAGES & TECHNOLOGIES</h2>
 
-\<div align="center">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,cpp,cs,java,python&theme=dark" alt="Programming languages" />
+</div>
 
-\<a href="[https://github.com/Dashabyplru/course-project-2-sem](https://github.com/Dashabyplru/course-project-2-sem)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru&repo=course-project-2-sem&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru\&repo=course-project-2-sem\&theme=midnight-purple\&hide_border=true)" />
-\</a>
+<h3 align="center">Currently exploring</h3>
 
-\<a href="[https://github.com/Dashabyplru/ITMouse](https://github.com/Dashabyplru/ITMouse)">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru&repo=ITMouse&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru\&repo=ITMouse\&theme=midnight-purple\&hide_border=true)" />
-\</a>
-
-\<a href="[https://github.com/Dashabyplru/Project_OPI](https://github.com/Dashabyplru/Project_OPI)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru&repo=Project_OPI&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru\&repo=Project_OPI\&theme=midnight-purple\&hide_border=true)" /> \</a>
-
-\<a href="[https://github.com/Dashabyplru/MDS-2026](https://github.com/Dashabyplru/MDS-2026)">   \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru&repo=MDS-2026&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=Dashabyplru\&repo=MDS-2026\&theme=midnight-purple\&hide_border=true)" /> \</a>
-
-\</div>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=react,nodejs&theme=dark" alt="React and Node.js" />
+</div>
 
 ---
 
-## 📊 GITHUB STATISTICS
+<!-- TOOLS -->
+<h2 align="center">⌗ MY TOOLS</h2>
 
-\<div align="center">
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,visualstudio,sublime&theme=dark" alt="Development tools" />
+</div>
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Dashabyplru&show_icons=true&theme=midnight-purple&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Dashabyplru\&show_icons=true\&theme=midnight-purple\&hide_border=true\&count_private=true)" width="49%" />
-
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Dashabyplru&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Dashabyplru\&layout=compact\&theme=midnight-purple\&hide_border=true)" width="41%" />
-
-\<br/>
-
-\<img src="[https://streak-stats.demolab.com?user=Dashabyplru&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=Dashabyplru\&theme=midnight-purple\&hide_border=true)" width="70%" />
-
-\</div>
+<p align="center">
+  Visual Studio Code · Visual Studio · Sublime Text
+</p>
 
 ---
 
-## 🌐 CONNECT WITH ME
+<!-- GITHUB ANALYTICS -->
+<h2 align="center">⌗ GITHUB ANALYTICS</h2>
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Dashabyplru](https://github.com/Dashabyplru)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Profile-8A2BE2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-8A2BE2?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+  <a href="https://github.com/Dashabyplru">
+    <img
+      width="70%"
+      src="https://streak-stats.demolab.com?user=Dashabyplru&theme=midnight-purple&hide_border=true"
+      alt="GitHub Streak Stats"
+    />
+  </a>
 
-\<br/>\<br/>
+  <br><br>
 
-**Thanks for visiting my profile! 💜**
+  <a href="https://github.com/Dashabyplru">
+    <img
+      src="https://img.shields.io/badge/Visit_my_GitHub-9B59B6?style=for-the-badge&logo=github&logoColor=white"
+      alt="Visit GitHub"
+    />
+  </a>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:30004D,50:8A00A8,100:4B006E&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:30004D,50:8A00A8,100:4B006E\&height=100\&section=footer)" width="100%" />
+</div>
 
-\</div>
+---
+
+<!-- CONTACT ME -->
+<h2 align="center">⌗ CONTACT ME</h2>
+
+<div align="center">
+
+  <a href="https://t.me/bibbliq">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+
+  <a href="https://instagram.com/dasha_markhel">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+
+  <a href="https://www.linkedin.com/in/darya-markhel-39b60b348/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+
+</div>
+
+<br>
+
+<!-- 💜 FOOTER BANNER -->
+<div align="center">
+
+  <br>
+  <p>Thanks for visiting my profile! ♡</p>
+
+  <img
+    src="https://i.pinimg.com/1200x/05/26/04/0526045cf3ca4bdde180eafcbf6a0555.jpg"
+    width="100%"
+    alt="Footer banner"
+  />
+
+  <p><b>Have a lovely day! 💜</b></p>
+
+</div>

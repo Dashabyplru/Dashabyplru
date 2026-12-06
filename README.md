@@ -6,7 +6,7 @@
 
 **I'm Bibbliq (Dashabyplru)!** 😇✨
 
-[![GitHub](https://img.shields.io/badge/GitHub-Dashabyplru-8A2BE2?style=for-the-badge&logo=github)](https://github.com/Dashabyplru)
+[![GitHub](https://i.pinimg.com/736x/03/e8/19/03e819198d8b2d2324b0a74a5e81d539.jpg)](https://github.com/Dashabyplru)
 
 <br>
 
